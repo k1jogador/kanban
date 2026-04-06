@@ -38,7 +38,7 @@
             android:id="@+id/textView"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Descrição"
+            android:text="@string/description_text"
             android:textColor="@color/white"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
@@ -79,7 +79,7 @@
                 android:layout_height="wrap_content"
                 android:buttonTint="@color/white"
                 android:id="@+id/rbTodo"
-                android:text="A Fazer"
+                android:text="@string/status_task_todo"
                 android:checked="true"
                 android:textColor="@color/white"
                 android:theme="@style/MyRadioButton"
@@ -89,7 +89,7 @@
                 android:layout_height="wrap_content"
                 android:buttonTint="@color/white"
                 android:id="@+id/rbDoing"
-                android:text="Fazendo"
+                android:text="@string/status_task_doing"
                 android:theme="@style/MyRadioButton"
                 android:textColor="@color/white"
                 android:textSize="16sp"/>
@@ -98,7 +98,7 @@
                 android:layout_height="wrap_content"
                 android:buttonTint="@color/white"
                 android:id="@+id/rbDone"
-                android:text="Feito"
+                android:text="@string/status_task_done"
                 android:theme="@style/MyRadioButton"
                 android:textColor="@color/white"
                 android:textSize="16sp"/>
@@ -112,13 +112,10 @@
             app:layout_constraintTop_toBottomOf="@id/radioGroup"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            android:background="@drawable/bg_btn"
-            app:backgroundTint="@null"
-            android:text="Salvar"
+            android:text="@string/text_button_save"
             android:textSize="18sp"
-            android:textAllCaps="false"
-
-            android:textColor="@color/color_default"/>
+            style="@style/ButtonTheme"
+            />
         
         <ProgressBar
             android:layout_width="wrap_content"

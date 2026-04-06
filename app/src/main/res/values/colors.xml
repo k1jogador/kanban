@@ -2,7 +2,12 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    
     <color name="color_default">#C40563</color>
+    <color name="color_delete">#E96227</color>
+    <color name="color_details">#2BD571</color>
+
+    
     <color name="green">#4EE408</color>
 
 </resources>

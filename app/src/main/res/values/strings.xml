@@ -12,11 +12,26 @@
 
     <string name="password_empty_register">Preencha uma senha.</string>
     <string name="email_empty_register">Preencha um e-mail válido.</string>
-    
+
+    <string name="description_text">Descrição</string>
     <string name="description_empty">Preencha uma descrição.</string>
 
     <string name="text_title_warning">Atenção</string>
     <string name="text_button_warning">Entendi</string>
 
+    <string name="hint_edit_email">Digite seu e-mail</string>
+    <string name="hint_edit_senha">Digite sua senha</string>
+
+    <string name="email_text">E-mail</string>
+    <string name="senha_text">Senha</string>
+
+    <string name="text_title_login">Login</string>
+    <string name="text_title_register">Criar Conta</string>
+    <string name="text_title_recover">Recuperar Conta</string>
+
+    <string name="text_button_send">Enviar</string>
+    <string name="text_button_save">Salvar</string>
+
+    <string name="text_info_recover">Informe seu email de cadastro para receber \n um link para alteração de senha.</string>
 
 </resources>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/contraint1"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:cardCornerRadius="15dp"
+        android:layout_margin="8dp"
+
+        >
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp"
+            android:id="@+id/contraint2">
+            
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/textDescription"
+                tools:text="Criar layout da tela login do app"
+                android:textSize="16dp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                />
+
+            <ImageView
+                android:id="@+id/buttonBack"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_backward"
+                app:layout_constraintEnd_toStartOf="@id/buttonDelete"
+                app:layout_constraintTop_toTopOf="@id/buttonEditar"
+                app:layout_constraintBottom_toBottomOf="@id/buttonEditar"
+                android:contentDescription="Anterior"
+                />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonDelete"
+
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_btn"
+                app:backgroundTint="@color/color_delete"
+                android:text="Remover"
+                android:textAllCaps="false"
+                android:textSize="12sp"
+
+                app:layout_constraintBottom_toBottomOf="@+id/buttonEditar"
+                app:layout_constraintEnd_toStartOf="@+id/buttonEditar"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintHorizontal_chainStyle="packed"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/buttonEditar" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonEditar"
+
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+
+                android:background="@drawable/bg_btn"
+                app:backgroundTint="@color/color_default"
+                android:text="Editar"
+                android:textAllCaps="false"
+                android:textSize="12sp"
+
+                android:layout_marginHorizontal="8dp"
+
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/buttonDetails"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toEndOf="@+id/buttonDelete"
+                app:layout_constraintTop_toBottomOf="@+id/textDescription"
+
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="16dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_btn"
+                android:text="Detalhes"
+                android:textAllCaps="false"
+                android:textSize="12sp"
+                app:backgroundTint="@color/color_details"
+                app:layout_constraintBottom_toBottomOf="@+id/buttonEditar"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toEndOf="@+id/buttonEditar"
+                app:layout_constraintTop_toTopOf="@+id/buttonEditar" />
+
+            <ImageView
+                android:id="@+id/buttonForward"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_forward"
+                app:layout_constraintStart_toEndOf="@id/buttonDetails"
+                app:layout_constraintTop_toTopOf="@id/buttonEditar"
+                app:layout_constraintBottom_toBottomOf="@id/buttonEditar"
+                android:contentDescription="Próximo"
+                />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

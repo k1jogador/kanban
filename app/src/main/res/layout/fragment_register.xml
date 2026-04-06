@@ -74,9 +74,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Enviar"
-            android:textColor="@color/color_default"
-            app:backgroundTint="@null"
-            android:background="@drawable/bg_btn"
+            style="@style/ButtonTheme"
             android:layout_marginTop="16dp"/>
 
         <ProgressBar

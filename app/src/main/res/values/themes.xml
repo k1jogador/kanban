@@ -32,4 +32,12 @@
         <item name="android:textSize">16sp</item>
     </style>
 
+
+    <style name="ButtonTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:background">@drawable/bg_btn</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/color_default</item>
+        <item name="backgroundTint">@null</item>
+    </style>
+
 </resources>

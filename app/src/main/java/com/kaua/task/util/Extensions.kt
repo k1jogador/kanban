@@ -19,14 +19,14 @@ fun Fragment.initToolbar(toolbar: Toolbar){
 fun Fragment.showBottomSheet(
     titleDialog: Int? = null,
     titleButton: Int? = null,
-    message: Int,
+    message: String,
     onClick: () -> Unit = {}
 ){
     val bottomSheetDialog = BottomSheetDialog(requireContext(), R.style.BottomSheetDialog)
     val binding = BottomSheetBinding.inflate(layoutInflater, null, false)
 
     binding.title.text = getText(titleDialog ?: R.string.text_title_warning)
-    binding.message.text = getText(message)
+    binding.message.text = message
     binding.button.text=getText(titleButton ?: R.string.text_button_warning)
     binding.button.setOnClickListener {
         onClick()
