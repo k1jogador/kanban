@@ -7,6 +7,11 @@
     <color name="color_delete">#E96227</color>
     <color name="color_details">#2BD571</color>
 
+    <color name="color_status_todo">#FFA200</color>
+    <color name="color_status_done">#0FB3FF</color>
+
+    <color name="color_primary">#343333</color>
+
     
     <color name="green">#4EE408</color>
 
