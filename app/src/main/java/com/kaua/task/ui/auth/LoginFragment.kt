@@ -5,7 +5,7 @@ import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import android.widget.Toast
+
 import androidx.navigation.fragment.findNavController
 import com.kaua.task.R
 import com.kaua.task.databinding.FragmentLoginBinding
@@ -15,11 +15,12 @@ class LoginFragment : Fragment() {
     private var _binding: FragmentLoginBinding? = null
     private  val binding get() = _binding!!
 
+
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?,
         savedInstanceState: Bundle?
     ): View {
-        // Inflate the layout for this fragment
+
         _binding = FragmentLoginBinding.inflate(inflater, container,false)
         return binding.root
     }
@@ -57,6 +58,10 @@ class LoginFragment : Fragment() {
             showBottomSheet(message = getString(R.string.email_empty))
         }
     }
+
+
+
+
 
     override fun onDestroy() {
         super.onDestroy()

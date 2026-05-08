@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "490203906964",
+    "project_id": "taskapp-7a611",
+    "storage_bucket": "taskapp-7a611.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:490203906964:android:913e9156411d864ec34581",
+        "android_client_info": {
+          "package_name": "com.kaua.task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXqnCUPlDGaUY4Jbq48faWCUv_hbem0VE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
